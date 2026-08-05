@@ -49,17 +49,17 @@ cv:
       - name: "Markdown Learning Tutorial"
         location: "[learn-markdown-game.com](https://learn-markdown-game.com)"
         highlights:
-          - "React app with polished UI to teach markdown as a game"
+          - "Level-based interactive tutorial that teaches Markdown by doing rather than watching"
           - "Maintains 200 monthly active users and handles over 1,000 challenges completed per month"
       - name: "Temple Tracker Mobile App"
         highlights:
-          - "Built using React Native, Expo, Firebase, PostHog, and Sentry"
+          - "Built using React Native, Expo, Firebase, PostHog Analytics, and Sentry"
           - "Consistently achieves 200+ WAU across iOS and Android"
       - name: "Dynamic QR Code Manager"
         location: "[QR-Universe.com](https://qr-universe.com)"
         highlights:
-          - "SaaS platform for creating and tracking dynamic QR codes using Next.js, Supabase, and Vercel"
-          - "Implemented scan analytics, authentication, and automated background jobs"
+          - "Full-stack SaaS platform for creating, customizing, and managing dynamic QR codes with scan analytics"
+          - "Built with Next.js, Supabase, SQL, Stripe, Resend, Vercel, and automated cron jobs"
     skills:
       - label: "Languages"
         details: "TypeScript, JavaScript, C#, Python, Java, SQL"
@@ -70,7 +70,7 @@ cv:
       - label: "Cloud & DevOps"
         details: "Azure Functions, GitHub Actions, Vercel, Git"
       - label: "Tools"
-        details: "PostHog, Sentry, Google Analytics"
+        details: "PostHog, Sentry, Firebase Analytics"
       - label: "Languages"
         details: "English (Native), Spanish (Fluent)"
       - label: "Certifications & Honors"
